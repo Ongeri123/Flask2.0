@@ -2,10 +2,11 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-# In-memory "database"
+#json data
 todos = [
     {"id": 1, "title": "Learn Flask", "done": False},
-    {"id": 2, "title": "Build a Todo API", "done": False}
+    {"id": 2, "title": "Build a Todo API", "done": False},
+    {"id": 3, "title": "Run the app", "done": False}
 ]
 
 #  Get all todos
